@@ -1,0 +1,14 @@
+opencollection: 1.0.0
+info:
+  name: "My Workspace"
+  type: workspace
+
+collections:
+  - name: "ATLAS"
+    path: "/home/mustafa/Documents/bruno/ATLAS"
+  - name: "REWARD"
+    path: "/home/mustafa/Documents/bruno/REWARD"
+
+specs:
+
+docs: ''
