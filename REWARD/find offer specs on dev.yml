@@ -1,0 +1,31 @@
+info:
+  name: find offer specs on dev
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: http://localhost:8080/offer-specs/find?page=0&size=100
+  headers:
+    - name: Accept-Language
+      value: es
+  params:
+    - name: page
+      value: "0"
+      type: query
+    - name: size
+      value: "100"
+      type: query
+    - name: sort
+      value: priority%2CDESC
+      type: query
+      disabled: true
+  auth:
+    type: bearer
+    token: eyJraWQiOiJkZXYta2V5LTIwMjUiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJodHRwczovL3VuaWNvcmV3YXJkLWFwaS51bmljb3N0dWRpby5hcHAiLCJzdWIiOiJiODJiNDkwNi00ODE2LTQ2NjctOGI5Yi01ZGM0MzBiMzAwMDUiLCJhcGkiOnRydWUsImV4cCI6MTc3NjE2MzU0NywidHlwZSI6IkJlYXJlciIsImlhdCI6MTc3NDg2NzU0N30.UeERQlzWvhWM_I59ufWfprKIbCDtLJCC0TKFNQOGcJRJZGitdXrLaiQ26Dsr7lPHHEpimobL-w_SfFoOrxHaQObfNe-gJr0QbISV57lzIceRZ8IDcUCQv03ndVzYVBR6F7PjNWJEwbXn9FFCPbTQf6CkjmF0rwrmNmUVTl5PlZfGRsNbmjGe-KV0EXVLNTZqFBviIaw3OkP8813XmMEN9knC9_1t93wMuL9gTMQVCvv0IaXdsPU9InHdtexphUXwwLyKcRyt-KDf_ckHgeVuhziqCje3zU8RClofUFDqkEi1S2gkdQNMLAyNpZwPhCvNgu6og6QuS9cnThoKJHyO0A
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

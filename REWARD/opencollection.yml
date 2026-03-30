@@ -1,0 +1,26 @@
+opencollection: 1.0.0
+
+info:
+  name: REWARD
+config:
+  proxy:
+    inherit: true
+    config:
+      protocol: http
+      hostname: ""
+      port: ""
+      auth:
+        username: ""
+        password: ""
+      bypassProxy: ""
+
+request:
+  auth:
+    type: bearer
+    token: eyJraWQiOiJyZXdhcmRiYXNlLWtleS0yMDI1IiwiYWxnIjoiUlMyNTYifQ.eyJpc3MiOiJodHRwczovL3VuaWNvcmV3YXJkLWFwaS51bmljb3N0dWRpby5hcHAiLCJzdWIiOiJlZWUzNTZkNC00MzBiLTQ1ZmMtOTU5Ny1lZWY5OGUxYjYzMjEiLCJhcGkiOnRydWUsImV4cCI6MTc3NTczNjM2MywidHlwZSI6IkJlYXJlciIsImlhdCI6MTc3NDQ0MDM2M30.GkzArlSyBxY1a6PN_Ka0ZvSFTo1dPItHqzTHVR56W78JA2r2LwDlmWnv0_PWjSABJvOd7QLmTCiVgXxxoNxIXjTrxJBAUGpTr4XPCjpR1Z7gvJ9GEeHRXHTyBKcrpyPxnU_E28SxxXXetxtMhaBMI_9YPj-Wviq9Q-uDnsGpLA9aNNZ_rOoW2abo4SLN-5A_H-wKDP20jtY9-qt94EhP9fiyDsSzCRJpVyXtDMZNG5DaQOXnAmOVvUtsIYCyBA8FUfaF9m-V-O_Da3cotLESrzZ5Uegl5iXLeQOQuo-yuXC3Jp9kcTBQUwnmoBQaFLKlAh-VPf4UIVTwYUAgy6HXwQ
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git

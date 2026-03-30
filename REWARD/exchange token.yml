@@ -1,0 +1,28 @@
+info:
+  name: exchange token
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: http://localhost:8080/auth/social
+  headers:
+    - name: CF-Connecting-IP
+      value: 2a00:1d35:804e:c900:1894:bcab:7a94:e299
+    - name: CF-IPCountry
+      value: TR
+  body:
+    type: json
+    data: |-
+      {
+        "provider": "FIREBASE",
+        "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjM3MzAwNzY5YTA3ZTA1MTE2ZjdlNTEzOGZhOTA5MzY4NWVlYmMyNDAiLCJ0eXAiOiJKV1QifQ.eyJuYW1lIjoiTXVzdGFmYSBHw5zDhyIsInBpY3R1cmUiOiJodHRwczovL2xoMy5nb29nbGV1c2VyY29udGVudC5jb20vYS9BQ2c4b2NJX3RfVVF4OThodkoxRC05ci1tNGpyYW1wWVFVa3BPMDh5ak8zeHBxY0l1cGZNblFSRzNBPXM5Ni1jIiwiaXNzIjoiaHR0cHM6Ly9zZWN1cmV0b2tlbi5nb29nbGUuY29tL3VuaWNvLXJld2FyZHMiLCJhdWQiOiJ1bmljby1yZXdhcmRzIiwiYXV0aF90aW1lIjoxNzc0ODY3MTc5LCJ1c2VyX2lkIjoiYmNJWVBwWDk1elVJVnFrajJId1NTSk1pbVc0MiIsInN1YiI6ImJjSVlQcFg5NXpVSVZxa2oySHdTU0pNaW1XNDIiLCJpYXQiOjE3NzQ4NjcxNzksImV4cCI6MTc3NDg3MDc3OSwiZW1haWwiOiJtdXN0YWZhZ3VjaEBnbWFpbC5jb20iLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwiZmlyZWJhc2UiOnsiaWRlbnRpdGllcyI6eyJnb29nbGUuY29tIjpbIjExNDczODczNTUzMDMzOTMyODk2MCJdLCJlbWFpbCI6WyJtdXN0YWZhZ3VjaEBnbWFpbC5jb20iXX0sInNpZ25faW5fcHJvdmlkZXIiOiJnb29nbGUuY29tIn19.Tf0IktArk8u9atCcGF7MxvBz2px7CWvTQT5Inxc6Yflb6YOJffgiOv7J1GhtrIYWzhCsjBU4xKAF26WRVokddvalO1JS0bDYJk8UTTTd2DBNl-_Buww3B6hPARv1i8qpLnCiC9fxAfZktJRHjo-4VgnRuuvyo_9qKQMR51KGfth-sm7oqVhFwErS6DD13thhbyvzQ_k3YHv4jKfXSGfYD0rpyqtpO9meSfUza0ZNaC9xPvHSBhdSGTqASdrAXynSo7YcsiYyDTVhH-iGHCeXrk58w_tQcSSP8MzwzZfBSbEE34QL5TIKpq1oU3ZLVWKqcg_2cA76zn7em1XT8gnKEw",
+        "countryCode": "TR",
+        "platform": "WEB"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

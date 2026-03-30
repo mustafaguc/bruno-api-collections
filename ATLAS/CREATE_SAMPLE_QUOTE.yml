@@ -1,0 +1,26 @@
+info:
+  name: CREATE_SAMPLE_QUOTE
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:8000/api/autoquotes/quote-requests/
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "customer_name": "John Doe",
+        "customer_email": "john@example.com",
+        "description": "Commercial Oven, Industrial Mixer, Walk-in Cooler"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
